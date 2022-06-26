@@ -1,5 +1,18 @@
 # 깃허브 이슈 관리 앱 만들기
 
+## 💡 프로젝트의 목적?
+- 최대한 가벼운 뷰컨트롤러를 만들어보기
+    - Coordinator + MVVM 구조를 채택해서, 화면 전환 흐름 및 모델 관련 연산 등에 대한 책임을 뷰컨트롤러부터 분리
+- RxSwift와 같인 라이브러리 없이 반응형 프로그래밍(Reactive Programming) 구조 만들어보기
+- NetworkManager, UserDefault 등의 여러 프로젝트에 적용할 수 있는 '모듈화' 된 객체 만들어보기
+- Github API 호출 및 Github Oauth 사용해보기
+    - Alamofire로 CRUD에 관련된 Rest API 요청해보기
+    - Github Oauth를 통해 인증해보기, 인증 토큰 관리 고민해보기
+    - SceneDelegate 혹은 AppDelegate를 통해 딥링크 관리해보기
+- Testable한 구조 만들어보기
+    - 최대한 모든 뷰모델의 로직들을 단위테스트 할 수 있도록 해보기
+    - MockNetowrkManager 등의 필요한 Mock 객체 직접 구현해보기
+    
 ## 💡 앱 구조 기본 틀 짜기
 #### Why Coordinator?
 - 뷰컨트롤러에서 다른 뷰컨트롤러로 화면전환하는 책임을 뷰컨트롤러로부터 분리시키기 위함
